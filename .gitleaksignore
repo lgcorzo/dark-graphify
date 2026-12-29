@@ -1,0 +1,3 @@
+# Synthetic upstream test fixtures for graphify.security.redact_secrets()
+38046fcfa7544077f21a98538e82c01074f01a06:tests/test_security.py:private-key:567
+44bd623a2ecd82198c354006cd0a3caf1bc452d0:tests/test_security.py:jwt:476
