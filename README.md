@@ -1,4 +1,4 @@
-Maintained fork of [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify). It applies security patches and maintenance fixes on top of upstream. Part of the [Dark Gravity](https://github.com/lgcorzo/rust_CACD_autonomous_factory) factory. License: Apache-2.0.
+Maintained fork of [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify). It applies security patches and maintenance fixes on top of upstream. Part of the [Dark Gravity](https://github.com/lgcorzo/rust_CACD_autonomous_factory) factory. License: Apache-2.0 OR MIT.
 
 <p align="center">
   <a href="https://graphify.com"><img src="https://raw.githubusercontent.com/Graphify-Labs/graphify/v8/docs/graphify-logo.png" width="360" height="189" alt="Graphify"/></a>

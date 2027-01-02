@@ -2,7 +2,7 @@
 
 ## 1. Upstream Origin
 - **Upstream Repository:** [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
-- **License:** Apache-2.0 (preserved in `LICENSE`)
+- **License:** Dual-licensed Apache-2.0 OR MIT (preserved in `LICENSE` and `LICENSE-MIT`)
 - **Original Copyright & Attribution:** All upstream copyright notices and contributor attributions remain intact.
 
 ## 2. Purpose of the `@lgcorzo` Maintained Fork
